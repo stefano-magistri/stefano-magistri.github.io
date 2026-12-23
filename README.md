@@ -24,8 +24,9 @@ I have experience in financial-services software, enterprise integrations, legac
 
 A personal medical-management application built with **.NET 10 Blazor Web App using Interactive Server rendering**, using EF Core and SQLite. The project covers patient and therapy workflows as well as PDF generation, machine/user-bound licensing, database backup and recovery, automated tests, and Windows installation and upgrade workflows.
 
-- [Browse the source and screenshots](https://github.com/stefano-magistri/Praxiom)
-- [See Praxiom alongside my professional case studies](https://stefano-magistri.github.io/)
+- [Try the interactive demo](https://stefano-magistri.github.io/Praxiom/) — Italian interface with fictional data.
+- [Source and screenshots](https://github.com/stefano-magistri/Praxiom)
+- [Praxiom on my portfolio](https://stefano-magistri.github.io/#praxiom)
 
 ### Technical Articles
 
